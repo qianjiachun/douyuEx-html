@@ -13,15 +13,14 @@
 <!-- <advertisement /> -->
 
 ### 本次更新内容
-1. 【新增】增强版画中画功能，支持弹幕飘屏、发弹幕、弹幕样式自定义等功能[#145](https://github.com/qianjiachun/douyuEx/pull/145)
-2. 【新增】右上角真实人数新增贵宾数显示
-3. 【新增】直播工具条新增精灵球，可用于隐藏礼物栏后使用插件功能
-4. 【新增】新增未登录斗鱼的情况下，可锁定观看最高画质
-5. 【修复】修复直播回放切换分P时时间轴不正确的bug
-6. 【修复】修复同屏播放解析直播流失败的bug[#146](https://github.com/qianjiachun/douyuEx/pull/146)
-7. 【优化】隐藏礼物栏开关移动到左侧，避免遮挡
+1. 【修复】修复特殊时期斗鱼弹幕不显示的bug
+2. 【修复】修复画中画增强版全屏后开启面板消失的问题[#149](https://github.com/qianjiachun/douyuEx/pull/149)
+3. 【优化】一键续牌粉丝荧光棒数量改为读取上次[#150](https://github.com/qianjiachun/douyuEx/pull/150)
+4. 【优化】播放器工具条精灵球加入画中画、复制直播流、切换音频流功能
+5. 【优化】调整截图按钮位置
 
-![img1](https://c-yuba.douyucdn.cn/yubavod/b/zEqAvQaXrd5L/c360a8a95a07bdaa4c27f67e348404a4.png)
+![img1](https://c-yuba.douyucdn.cn/yubavod/b/zEqAvQaXrd5L/e6da10baf409a29e7c8bb787ec7e1f2c.png)
+
   
 ### 没有精灵球图标❓
 1. 点击油猴脚本图标，打开【开发人员模式】，打开【允许用户脚本】，然后重启浏览器即可

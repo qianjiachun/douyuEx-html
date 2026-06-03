@@ -1,6 +1,15 @@
 ## 更新内容
 <!-- <advertisement/> -->
 
+### 2026年6月3日
+1. 【修复】修复特殊时期斗鱼弹幕不显示的bug
+2. 【修复】修复画中画增强版全屏后开启面板消失的问题[#149](https://github.com/qianjiachun/douyuEx/pull/149)
+3. 【优化】一键续牌粉丝荧光棒数量改为读取上次[#150](https://github.com/qianjiachun/douyuEx/pull/150)
+4. 【优化】播放器工具条精灵球加入画中画、复制直播流、切换音频流功能
+5. 【优化】调整截图按钮位置
+
+![img1](https://c-yuba.douyucdn.cn/yubavod/b/zEqAvQaXrd5L/e6da10baf409a29e7c8bb787ec7e1f2c.png)
+
 ### 2026年5月20日
 1. 【新增】增强版画中画功能，支持弹幕飘屏、发弹幕、弹幕样式自定义等功能[#145](https://github.com/qianjiachun/douyuEx/pull/145)
 2. 【新增】右上角真实人数新增贵宾数显示
