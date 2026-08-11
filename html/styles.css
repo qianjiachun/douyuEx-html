@@ -17,7 +17,7 @@
   --color-border: #dfe7e9;
   --color-border-strong: #cedadd;
   --font-ui: "Segoe UI", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
-  --font-reading: "Songti SC", "STSong", SimSun, serif;
+  --font-reading: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
   --radius-sm: 6px;
   --radius-card: 8px;
@@ -68,7 +68,7 @@ img {
   border-radius: var(--radius-sm);
   background: var(--color-primary-strong);
   color: #ffffff;
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 700;
   text-decoration: none;
   transform: translateY(calc(-100% - 24px));
@@ -102,9 +102,9 @@ main {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-items: center;
-  gap: 6px;
-  min-height: 88px;
-  padding: 12px;
+  gap: 8px;
+  min-height: 0;
+  padding: 10px;
   border: 1px solid rgba(63, 127, 140, 0.16);
   border-radius: var(--radius-card);
   background: rgba(255, 255, 255, 0.9);
@@ -115,12 +115,12 @@ main {
   display: flex;
   min-width: 0;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
 }
 
 .project-brand img {
-  width: 48px;
-  height: 48px;
+  width: 44px;
+  height: 44px;
   flex: none;
   object-fit: contain;
 }
@@ -133,35 +133,120 @@ main {
   min-width: 0;
   overflow: hidden;
   color: var(--color-text);
-  font-size: 18px;
+  font-size: 0.9375rem;
   font-weight: 750;
   line-height: 1.2;
   text-overflow: ellipsis;
 }
 
+.project-meta {
+  display: grid;
+  width: 8rem;
+  justify-items: end;
+  gap: 0;
+}
+
 .project-years {
   display: flex;
+  width: auto;
   align-items: center;
-  justify-self: end;
-  gap: 7px;
+  justify-content: flex-start;
+  gap: 4px;
   color: var(--color-primary-strong);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 0.6875rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
 
 .project-years i {
-  width: 24px;
+  width: 14px;
+  max-width: none;
   height: 2px;
+  flex: none;
   border-radius: 1px;
   background: var(--color-primary);
+}
+
+.copy-button.project-community-copy {
+  width: auto;
+  min-width: 0;
+  min-height: 44px;
+  justify-content: flex-start;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--color-text-secondary);
+  font-size: 0.5625rem;
+}
+
+.copy-button.project-community-copy strong {
+  font-family: var(--font-mono);
+  font-size: 0.5625rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.copy-button.project-community-copy svg {
+  display: block;
+  width: 11px;
+  height: 11px;
+  flex: none;
+}
+
+.copy-button.project-community-copy .qq-icon {
+  width: 12px;
+  height: 12px;
+}
+
+.copy-button.project-community-copy .copy-icon {
+  margin-left: auto;
+}
+
+.copy-button.project-community-copy .check-icon {
+  display: none;
+}
+
+.copy-button.project-community-copy[data-state="success"] .copy-icon {
+  display: none;
+}
+
+.copy-button.project-community-copy[data-state="success"] .check-icon {
+  display: block;
+  margin-left: auto;
+}
+
+.copy-button.project-community-copy:hover,
+.copy-button.project-community-copy[data-state="success"] {
+  border: 0;
+  background: transparent;
+  color: var(--color-primary-strong);
+}
+
+.copy-button.project-community-copy:active {
+  background: transparent;
+  color: #285761;
+}
+
+.copy-button.project-community-copy:focus-visible {
+  outline: 0;
+  text-decoration: none;
+}
+
+.copy-button.project-community-copy:focus-visible .copy-icon,
+.copy-button.project-community-copy:focus-visible .check-icon {
+  border-radius: 2px;
+  outline: 2px solid rgba(63, 127, 140, 0.34);
+  outline-offset: 2px;
 }
 
 .project-description {
   margin: 3px 0 0;
   color: var(--color-text-secondary);
-  font-size: 14px;
+  font-size: 0.6875rem;
   line-height: 1.45;
 }
 
@@ -175,8 +260,12 @@ main {
   box-shadow: var(--shadow-card);
   color: var(--color-text);
   font-family: var(--font-reading);
-  font-size: 17px;
-  line-height: 1.9;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-break: strict;
+  line-height: 1.82;
+  word-break: normal;
 }
 
 .farewell-card::before {
@@ -190,7 +279,7 @@ main {
 .farewell-card h1 {
   margin: 0 0 28px;
   font-family: var(--font-ui);
-  font-size: 27px;
+  font-size: 1.375rem;
   font-weight: 700;
   line-height: 1.35;
 }
@@ -208,18 +297,15 @@ main {
   background: var(--color-danger-soft);
   color: #703434;
   font-family: var(--font-ui);
-  font-size: 16px;
+  font-size: 0.875rem;
   font-weight: 650;
-  line-height: 1.75;
+  line-height: 1.65;
 }
 
 .farewell-card .poem {
   margin-top: 32px;
   padding-top: 24px;
   border-top: 1px solid var(--color-border);
-  color: var(--color-primary-strong);
-  font-size: 20px;
-  font-weight: 600;
 }
 
 .farewell-card p:last-child {
@@ -230,7 +316,7 @@ main {
   margin-top: -8px;
   color: var(--color-text-secondary);
   font-family: var(--font-ui);
-  font-size: 16px;
+  font-size: 0.875rem;
   font-weight: 650;
   text-align: right;
 }
@@ -260,7 +346,7 @@ main {
   position: relative;
   margin: 0;
   padding-left: 14px;
-  font-size: 27px;
+  font-size: 1.375rem;
   font-weight: 720;
   line-height: 1.3;
 }
@@ -284,7 +370,7 @@ main {
   background: var(--color-primary-soft);
   color: var(--color-primary-strong);
   font-family: var(--font-mono);
-  font-size: 12px;
+  font-size: 0.6875rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
@@ -320,7 +406,7 @@ main {
   color: var(--color-primary-strong);
   content: counter(overview, decimal-leading-zero);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 0.625rem;
   font-weight: 700;
 }
 
@@ -336,7 +422,7 @@ main {
 
 .feature-overview h3 {
   margin: 0 0 8px;
-  font-size: 19px;
+  font-size: 1rem;
   font-weight: 700;
   line-height: 1.4;
 }
@@ -344,8 +430,8 @@ main {
 .feature-overview p {
   margin: 0;
   color: var(--color-text-secondary);
-  font-size: 16px;
-  line-height: 1.75;
+  font-size: 0.875rem;
+  line-height: 1.65;
 }
 
 .feature-list {
@@ -385,7 +471,7 @@ main {
   min-height: 64px;
   padding: 10px 12px;
   cursor: pointer;
-  font-size: 16px;
+  font-size: 0.875rem;
   font-weight: 650;
   line-height: 1.5;
   transition: background-color var(--motion-fast) var(--ease-standard), color var(--motion-fast) var(--ease-standard);
@@ -401,7 +487,7 @@ main {
   color: var(--color-primary-strong);
   content: counter(feature, decimal-leading-zero);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 0.625rem;
   font-weight: 700;
   font-variant-numeric: tabular-nums;
 }
@@ -444,8 +530,8 @@ main {
 .feature-list li {
   padding: 7px 0 7px 3px;
   color: var(--color-text-secondary);
-  font-size: 16px;
-  line-height: 1.7;
+  font-size: 0.875rem;
+  line-height: 1.65;
   overflow-wrap: anywhere;
 }
 
@@ -455,6 +541,76 @@ main {
 
 .history {
   background: var(--color-band);
+}
+
+.copy-button {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 14px;
+  border: 1px solid var(--color-primary-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-primary-strong);
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1;
+  touch-action: manipulation;
+  transition: background-color var(--motion-fast) var(--ease-standard), border-color var(--motion-fast) var(--ease-standard), box-shadow var(--motion-fast) var(--ease-standard);
+}
+
+.copy-button svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+.copy-button .check-icon {
+  display: none;
+}
+
+.copy-button[data-state="success"]:not(.project-community-copy) {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+}
+
+.copy-button[data-state="success"]:not(.project-community-copy) .copy-icon {
+  display: none;
+}
+
+.copy-button[data-state="success"]:not(.project-community-copy) .check-icon {
+  display: block;
+}
+
+.copy-button:hover {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+}
+
+.copy-button:active {
+  background: #285761;
+}
+
+.copy-button:focus-visible {
+  outline: 3px solid rgba(63, 127, 140, 0.3);
+  outline-offset: 3px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  margin: -1px;
+  padding: 0;
+  border: 0;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .copyright-section {
@@ -486,8 +642,8 @@ main {
 
 .site-footer p {
   margin: 0;
-  font-size: 16px;
-  line-height: 1.7;
+  font-size: 0.8125rem;
+  line-height: 1.6;
   text-align: center;
 }
 
@@ -551,7 +707,7 @@ main {
 }
 
 .history-year-label {
-  font-size: 23px;
+  font-size: 1.1875rem;
   font-weight: 720;
   line-height: 1.3;
   font-variant-numeric: tabular-nums;
@@ -565,7 +721,7 @@ main {
   background: var(--color-surface-muted);
   color: var(--color-text-tertiary);
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 0.625rem;
   font-weight: 700;
   text-align: center;
   font-variant-numeric: tabular-nums;
@@ -632,7 +788,7 @@ main {
   display: block;
   margin-bottom: 10px;
   color: var(--color-primary-strong);
-  font-size: 16px;
+  font-size: 0.875rem;
   font-weight: 700;
   line-height: 1.5;
   font-variant-numeric: tabular-nums;
@@ -641,8 +797,8 @@ main {
 .update-copy {
   min-width: 0;
   color: var(--color-text-secondary);
-  font-size: 16px;
-  line-height: 1.75;
+  font-size: 0.875rem;
+  line-height: 1.68;
   overflow-wrap: anywhere;
 }
 
@@ -684,7 +840,7 @@ main {
   background: var(--color-surface-muted);
   color: var(--color-text);
   font-family: var(--font-mono);
-  font-size: 0.9em;
+  font-size: 0.8125rem;
 }
 
 .custom-block {
@@ -732,6 +888,64 @@ main {
   }
 }
 
+@media (min-width: 320px) {
+  .project-card {
+    grid-template-columns: 44px minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    column-gap: 7px;
+    row-gap: 3px;
+  }
+
+  .project-brand,
+  .project-copy,
+  .project-meta {
+    display: contents;
+  }
+
+  .project-brand img {
+    grid-row: 1 / 3;
+    grid-column: 1;
+    align-self: center;
+  }
+
+  .project-brand strong {
+    grid-row: 1;
+    grid-column: 2;
+    align-self: baseline;
+  }
+
+  .project-description {
+    grid-row: 2;
+    grid-column: 2;
+    align-self: start;
+    margin-top: 0;
+  }
+
+  .project-years {
+    grid-row: 1;
+    grid-column: 3;
+    align-self: baseline;
+    justify-self: end;
+  }
+
+  .copy-button.project-community-copy {
+    position: relative;
+    grid-row: 2;
+    grid-column: 3;
+    min-height: 0;
+    height: 1rem;
+    align-self: start;
+    justify-self: end;
+    gap: 3px;
+  }
+
+  .copy-button.project-community-copy::before {
+    position: absolute;
+    inset: -14px -4px;
+    content: "";
+  }
+}
+
 @media (min-width: 640px) {
   .content-shell {
     width: min(720px, calc(100% - 48px));
@@ -747,41 +961,57 @@ main {
   }
 
   .project-card {
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 16px;
-    min-height: 96px;
-    padding-inline: 20px;
+    grid-template-columns: 48px minmax(0, 1fr) auto;
+    align-content: center;
+    column-gap: 14px;
+    row-gap: 2px;
+    min-height: 80px;
+    padding-inline: 16px;
+  }
+
+  .copy-button.project-community-copy {
+    gap: 5px;
   }
 
   .project-brand {
-    gap: 12px;
+    gap: 8px;
   }
 
   .project-brand img {
-    width: 58px;
-    height: 58px;
+    width: 48px;
+    height: 48px;
   }
 
   .project-brand strong {
-    font-size: 22px;
+    font-size: 1.0625rem;
+  }
+
+  .project-description {
+    font-size: 0.75rem;
   }
 
   .project-years {
-    justify-self: auto;
-    gap: 10px;
-    font-size: 13px;
+    justify-self: end;
+    gap: 4px;
+    font-size: 0.75rem;
   }
 
   .project-years i {
-    width: 34px;
+    width: 16px;
   }
 
   .farewell-card {
     padding: 40px 42px 44px;
+    font-size: 1.0625rem;
+    line-height: 1.9;
   }
 
   .farewell-card h1 {
-    font-size: 30px;
+    font-size: 1.875rem;
+  }
+
+  .farewell-card .notice {
+    line-height: 1.75;
   }
 
   .feature-section,
@@ -795,6 +1025,10 @@ main {
     margin-bottom: 24px;
   }
 
+  .section-header h2 {
+    font-size: 1.6875rem;
+  }
+
   .feature-overview article {
     padding: 22px 22px 22px 64px;
   }
@@ -803,20 +1037,39 @@ main {
     left: 22px;
   }
 
+  .feature-overview h3 {
+    font-size: 1.1875rem;
+  }
+
+  .feature-overview p {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
   .feature-list summary {
     grid-template-columns: 38px minmax(0, 1fr) 40px;
     gap: 12px;
     min-height: 68px;
     padding-inline: 16px;
+    font-size: 1rem;
   }
 
   .feature-list ul {
     padding: 14px 24px 22px 68px;
   }
 
+  .feature-list li {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+
   .history-year > summary {
     min-height: 78px;
     padding-inline: 22px 16px;
+  }
+
+  .history-year-label {
+    font-size: 1.4375rem;
   }
 
   .history-track {
@@ -834,6 +1087,20 @@ main {
   .update-entry::before {
     top: 31px;
     left: -23px;
+  }
+
+  .update-date {
+    font-size: 1rem;
+  }
+
+  .update-copy {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .site-footer p {
+    font-size: 1rem;
+    line-height: 1.7;
   }
 }
 
