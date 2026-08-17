@@ -47,3 +47,23 @@ copyButton?.addEventListener("click", async () => {
     setCopyState("error", "复制失败", "复制失败，请手动复制群号");
   }
 });
+
+const historyYears = document.querySelectorAll(".history-year");
+let historyScrollTimer;
+
+historyYears.forEach((year) => {
+  const summary = year.querySelector("summary");
+
+  summary?.addEventListener("click", () => {
+    clearTimeout(historyScrollTimer);
+    historyScrollTimer = window.setTimeout(() => {
+      if (year.open) {
+        const root = document.documentElement;
+        const previousScrollBehavior = root.style.scrollBehavior;
+        root.style.scrollBehavior = "auto";
+        window.scrollTo(0, window.scrollY + summary.getBoundingClientRect().top - 16);
+        root.style.scrollBehavior = previousScrollBehavior;
+      }
+    }, 50);
+  });
+});
