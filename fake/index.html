@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="钱嘉淳的个人主页，用于展示个人收集的小工具与浏览器插件。">
+  <meta name="keywords" content="个人主页,小工具,浏览器插件,油猴脚本">
+  <meta name="author" content="钱嘉淳">
+  <meta name="robots" content="index, follow">
+  <title>钱嘉淳的个人主页</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="site-title">钱嘉淳的个人主页</h1>
+      <p class="site-tagline">个人收集的小工具与插件 · 仅供展示与归档</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="block" aria-labelledby="about-heading">
+      <h2 id="about-heading">关于本站</h2>
+      <p>
+        本站为个人非商业用途页面，用于整理并展示本人在日常使用中收集、整理的一些小工具与浏览器插件。
+        内容以说明与链接索引为主，便于自己查阅，也欢迎访客了解用途。
+      </p>
+    </section>
+
+    <section class="block" aria-labelledby="tools-heading">
+      <h2 id="tools-heading">工具与插件</h2>
+    </section>
+
+    <section class="block" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">联系说明</h2>
+      <p>
+        本站不提供在线咨询或交易服务。如有工具使用问题，请通过各工具原作者提供的渠道反馈。
+        页面内容会不定期更新。
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> 钱嘉淳 · 个人主页</p>
+      <p class="icp">
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">苏ICP备19002385号-2</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

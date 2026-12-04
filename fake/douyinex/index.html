@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="我的生活记录，用于存放、展示个人日常片段与生活记录，并整理统计，方便未来回忆和观看。">
+  <meta name="keywords" content="生活记录,个人日记,日常片段">
+  <meta name="author" content="钱嘉淳">
+  <meta name="robots" content="index, follow">
+  <title>我的生活记录</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <h1 class="site-title">我的生活记录</h1>
+      <p class="site-tagline">个人日常片段 · 存放与展示</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="block" aria-labelledby="about-heading">
+      <h2 id="about-heading">关于本站</h2>
+      <p>
+        本网站主要用于存放、展示个人日常片段、生活记录。并对其进行整理统计，方便未来回忆和观看。
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© <span id="year"></span> 钱嘉淳 · 我的生活记录</p>
+      <p class="icp">
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">苏ICP备19002385号-8</a>
+      </p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

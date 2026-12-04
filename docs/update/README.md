@@ -1,6 +1,11 @@
 ## 更新内容
 <!-- <advertisement/> -->
 
+### 2026年12月4日
+1. 【新增】新增场馆模式
+2. 【修复】修复了一些已知问题
+![img1](https://c-yuba.douyucdn.cn/yubavod/b/zEqAvQaXrd5L/a57450a55a32bf23e1486c71665d217c.png)
+
 ### 2026年6月3日
 1. 【修复】修复特殊时期斗鱼弹幕不显示的bug
 2. 【修复】修复画中画增强版全屏后开启面板消失的问题[#149](https://github.com/qianjiachun/douyuEx/pull/149)
