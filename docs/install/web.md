@@ -13,14 +13,11 @@
 <!-- <advertisement /> -->
 
 ### 本次更新内容
-1. 【修复】修复特殊时期斗鱼弹幕不显示的bug
-2. 【修复】修复画中画增强版全屏后开启面板消失的问题[#149](https://github.com/qianjiachun/douyuEx/pull/149)
-3. 【优化】一键续牌粉丝荧光棒数量改为读取上次[#150](https://github.com/qianjiachun/douyuEx/pull/150)
-4. 【优化】播放器工具条精灵球加入画中画、复制直播流、切换音频流功能
-5. 【优化】调整截图按钮位置
+1. 【新增】新增场馆模式
+2. 【修复】修复了一些已知问题
 
-![img1](https://c-yuba.douyucdn.cn/yubavod/b/zEqAvQaXrd5L/e6da10baf409a29e7c8bb787ec7e1f2c.png)
-
+![img1](https://c-yuba.douyucdn.cn/yubavod/b/zEqAvQaXrd5L/a57450a55a32bf23e1486c71665d217c.png)
+  
   
 ### 没有精灵球图标❓
 1. 点击油猴脚本图标，打开【开发人员模式】，打开【允许用户脚本】，然后重启浏览器即可
