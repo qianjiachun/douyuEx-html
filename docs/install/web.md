@@ -17,7 +17,7 @@
 2. 【优化】优化了场馆模式投掷道具后的物理效果
 3. 【修复】修复已知问题
 
-![img1](https://c-yuba.douyucdn.cn/yubavod/b/zEqAvQaXrd5L/a57450a55a32bf23e1486c71665d217c.png)
+![img1](https://c-yuba.douyucdn.cn/yubavod/b/zEqAvQaXrd5L/c92cf2687f2822e4669bac72a0e77a66.png)
   
   
 ### 没有精灵球图标❓
