@@ -7,7 +7,7 @@ export default {
     data() {
         //这里存放数据
         return {
-            currentVersion: "2026.12.08.02"
+            currentVersion: "2026.12.10.01"
         };
     },
     methods: {
